@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-26",
+  "title": "2026년 12월 26일 복지 뉴스",
+  "generatedAt": "2026-12-27T11:11:15+09:00",
+  "collectionMode": "rss-no-ai",
+  "sourceCoverage": [
+    {
+      "name": "웰페어뉴스",
+      "url": "https://www.welfarenews.net/rss/allArticle.xml",
+      "status": "ok",
+      "feedItems": 50
+    },
+    {
+      "name": "복지타임즈",
+      "url": "https://www.bokjitimes.com/rss/allArticle.xml",
+      "status": "ok",
+      "feedItems": 50
+    },
+    {
+      "name": "에이블뉴스",
+      "url": "https://www.ablenews.co.kr/rss/allArticle.xml",
+      "status": "ok",
+      "feedItems": 50
+    },
+    {
+      "name": "경향신문 사회",
+      "url": "https://www.khan.co.kr/rss/rssdata/society_news.xml",
+      "status": "ok",
+      "feedItems": 50
+    },
+    {
+      "name": "경향신문 오피니언",
+      "url": "https://www.khan.co.kr/rss/rssdata/opinion_news.xml",
+      "status": "ok",
+      "feedItems": 50
+    },
+    {
+      "name": "보건복지부 보도자료",
+      "url": "https://www.mohw.go.kr/rss/board.es?mid=a10503000000&bid=0027&info",
+      "status": "ok",
+      "feedItems": 30
+    },
+    {
+      "name": "대한민국 정책브리핑 보도자료",
+      "url": "https://www.korea.kr/rss/pressrelease.xml",
+      "status": "error",
+      "feedItems": 0
+    },
+    {
+      "name": "서울시 보도자료",
+      "url": "https://seoulboard.seoul.go.kr/rss/RSSGenerator?bbsNo=158",
+      "status": "ok",
+      "feedItems": 50
+    },
+    {
+      "name": "내 손안에 서울 복지 RSS",
+      "url": "https://mediahub.seoul.go.kr/news/rss/07",
+      "status": "ok",
+      "feedItems": 20
+    },
+    {
+      "name": "광진구 보도자료",
+      "url": "https://www.gwangjin.go.kr/portal/bbs/B0000002/rssService.do?viewType=CONTBODY&bbsId=B02",
+      "status": "ok",
+      "feedItems": 10
+    }
+  ],
+  "sections": [
+    {
+      "name": "복지 전반에 관련된 주요 뉴스",
+      "items": [],
+      "note": "2026-12-26 00:00~23:59(KST) 기준, RSS 수집 범위에서 확인된 관련 뉴스가 없습니다."
+    },
+    {
+      "name": "서울시 복지 정책 및 복지 현장 관련 뉴스",
+      "items": [],
+      "note": "2026-12-26 00:00~23:59(KST) 기준, RSS 수집 범위에서 확인된 관련 뉴스가 없습니다."
+    },
+    {
+      "name": "광진구 지역 복지 관련 뉴스",
+      "items": [],
+      "note": "2026-12-26 00:00~23:59(KST) 기준, RSS 수집 범위에서 확인된 관련 뉴스가 없습니다."
+    }
+  ],
+  "excluded": [
+    "대한민국 정책브리핑 보도자료 수집 실패: HTTP Error 404: Not Found",
+    "복지 키워드 제외: ‘지만원 옹호’ 현수막 허용 논란…한준호, 유권해석 전수점검 지시",
+    "복지 키워드 제외: 전북 고창에 35㎝ 폭설…주민 대피하고 하늘길·뱃길 끊겨",
+    "복지 키워드 제외: 장흥군, 성탄절 화재로 삼남매 잃은 부모에 생계비·주거 지원",
+    "복지 키워드 제외: 대학가 잇단 해킹…교육부, 전국 380여개 대학에 긴급 보안 권고",
+    "복지 키워드 제외: 중·고교생도 ‘조희대 탄핵 규탄’ 교복행진…1600여명 참석 의사",
+    "복지 키워드 제외: 조희대 탄핵소추단, 대학생 직접 찾아간다…헌재엔 사실조회 등 24건 신청",
+    "복지 키워드 제외: “잊지 않겠습니다”…오송 참사 3년여 만에 충북도청에 추모조형물",
+    "복지 키워드 제외: 진도 앞바다 선박 충돌로 기름 42만2000ℓ 유출 추정···선장·항해사 입건",
+    "복지 키워드 제외: 편의점 점주는 심폐소생술, 손님들은 119 신고…외국인 살린 성탄절의 기적",
+    "복지 키워드 제외: 어린 자녀 2명 태우고 음주운전한 30대…택시 들이받아 6명 부상",
+    "복지 키워드 제외: “아이들 웃음소리 들리는 건 저 집뿐이었는데”…장흥 세 남매 화재 합동감식",
+    "복지 키워드 제외: 한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
+    "복지 키워드 제외: 이불 밖은 위험해!…서울 체감 영하 20도, 내일까지 강추위",
+    "복지 키워드 제외: (보도참고자료) 서울시 한파 일일상황보고(12.26. 주간)",
+    "복지 키워드 제외: (보도참고자료) 서울시 한파 일일상황보고(12.25~26. 야간)"
+  ]
+}
