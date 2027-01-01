@@ -1,5 +1,11 @@
 const archiveEntries = [
   {
+    date: "2026-12-31",
+    label: "2026년 12월 31일",
+    href: "posts/2026-12-31.html",
+    summary: "복지 전반 15건, 서울시 5건, 광진구 3건"
+  },
+  {
     date: "2026-12-30",
     label: "2026년 12월 30일",
     href: "posts/2026-12-30.html",
